@@ -4,13 +4,16 @@ How much spare stock is worth holding? I built this project to answer that for a
 retailer. I set reorder points for its 50 best-selling regular products, tested them against a year
 of **real demand**, and charted the trade-off between running out of stock and paying to hold more of it.
 
+I spent my career on the data side at Ally and TCS, and I wanted to practise the other half of the job:
+turning the numbers into a decision a store manager can act on.
+
 I also added two AI features. Gemini drafts SQL for plain-English business questions, and it can
 reword the manager's weekly update. I don't trust either on its own: the SQL is compared with a
 hand-checked answer, and a reworded update is thrown away if it contains a figure that isn't in the
 verified facts.
 
-The sales data is real. The retailer, the client and the engagement around them are a hypothetical
-plan I wrote up as an implementation case ([playbook](docs/implementation-playbook.md)).
+The sales data is real. The retailer as a client, and the engagement around it, are a practice
+scenario I wrote up as an implementation case ([playbook](docs/implementation-playbook.md)).
 
 The data is [UCI Online Retail II](https://doi.org/10.24432/C5CG6D): about 1.07 million real
 transactions from Dec 2009 to Dec 2011 (CC BY 4.0). Stock levels, costs and lead times are
